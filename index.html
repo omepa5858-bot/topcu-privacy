@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TOPCU Gizlilik Politikası | Omer Kocbay</title>
+    <meta name="description" content="TOPCU mobil uygulaması gizlilik politikası ve veri kullanım şartları.">
+    
+    <!-- Google Fonts: Inter & Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary-color: #007AFF; /* Apple Blue */
+            --text-dark: #1D1D1F;
+            --text-muted: #86868B;
+            --bg-light: #F5F5F7;
+            --card-bg: rgba(255, 255, 255, 0.8);
+            --border-radius: 20px;
+            --container-width: 800px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background-color: var(--bg-light);
+            background-image: 
+                radial-gradient(at 0% 0%, rgba(0, 122, 255, 0.05) 0px, transparent 50%),
+                radial-gradient(at 100% 100%, rgba(0, 122, 255, 0.05) 0px, transparent 50%);
+            color: var(--text-dark);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: var(--container-width);
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 50px;
+            animation: fadeInDown 0.8s ease-out;
+        }
+
+        .logo-area {
+            display: inline-block;
+            background: linear-gradient(135deg, #007AFF, #00C6FF);
+            color: white;
+            width: 70px;
+            height: 70px;
+            border-radius: 18px;
+            line-height: 70px;
+            font-family: 'Outfit', sans-serif;
+            font-size: 32px;
+            font-weight: 700;
+            margin-bottom: 20px;
+            box-shadow: 0 10px 20px rgba(0, 122, 255, 0.2);
+        }
+
+        h1 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 2.5rem;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            margin-bottom: 10px;
+        }
+
+        .meta-info {
+            color: var(--text-muted);
+            font-weight: 500;
+            font-size: 0.95rem;
+        }
+
+        main {
+            background: var(--card-bg);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            border-radius: var(--border-radius);
+            padding: 50px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.05);
+            animation: fadeInUp 1s ease-out;
+        }
+
+        section {
+            margin-bottom: 40px;
+        }
+
+        h2 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.4rem;
+            color: var(--primary-color);
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        p {
+            margin-bottom: 15px;
+            color: #3C3C43;
+            font-size: 1.05rem;
+        }
+
+        ul {
+            list-style: none;
+            margin-bottom: 20px;
+        }
+
+        li {
+            position: relative;
+            padding-left: 25px;
+            margin-bottom: 12px;
+            color: #3C3C43;
+        }
+
+        li::before {
+            content: "•";
+            color: var(--primary-color);
+            font-weight: bold;
+            display: inline-block;
+            width: 1em;
+            margin-left: -1em;
+            position: absolute;
+            left: 10px;
+            font-size: 1.2rem;
+        }
+
+        strong {
+            color: var(--text-dark);
+            font-weight: 600;
+        }
+
+        .contact-card {
+            background: rgba(0, 122, 255, 0.05);
+            border-radius: 15px;
+            padding: 25px;
+            border: 1px dashed rgba(0, 122, 255, 0.2);
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        footer a {
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        /* Animations */
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            body { padding: 20px 15px; }
+            main { padding: 30px 20px; }
+            h1 { font-size: 1.8rem; }
+            .logo-area { width: 60px; height: 60px; line-height: 60px; font-size: 28px; }
+        }
+
+        /* Print optimization */
+        @media print {
+            body { background: white; padding: 0; }
+            main { box-shadow: none; border: none; backdrop-filter: none; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <div class="logo-area">T</div>
+            <h1>TOPCU Gizlilik Politikası</h1>
+            <div class="meta-info">Son Güncelleme: 12 Mayıs 2026</div>
+        </header>
+
+        <main id="policy-content">
+            <section>
+                <p><strong>TOPCU</strong> ("Uygulama") olarak, kullanıcılarımızın gizliliğini korumak en önemli önceliğimizdir. Bu gizlilik politikası, mobil uygulamamızı kullandığınızda toplanan verileri, bu verilerin kullanım amaçlarını ve haklarınızı açıklamaktadır.</p>
+            </section>
+
+            <section>
+                <h2>1. Toplanan Kişisel Veriler</h2>
+                <p>Uygulamamızda size özel bir oyun deneyimi sunabilmek adına yalnızca aşağıdaki bilgileri doğrudan sizden talep ediyoruz:</p>
+                <ul>
+                    <li><strong>İsim / Kullanıcı Adı:</strong> Uygulama içindeki kimliğinizi belirlemek ve skor tablolarında (liderlik sıralaması) yer almanızı sağlamak için.</li>
+                    <li><strong>Yaş:</strong> İçeriğin kullanıcı grubuna uygunluğunu doğrulamak ve anonim istatistiksel analizler yapmak için.</li>
+                    <li><strong>Tutulan Futbol Takımı:</strong> Uygulama içi temaların özelleştirilmesi, takımlara özel düellolar ve taraftar bazlı yarışmalar düzenlemek için.</li>
+                    <li><strong>Profil Fotoğrafı:</strong> Kullanıcı profilinizi görselleştirmek ve oyun içi etkileşimlerde (rakip eşleşmeleri, sıralama listeleri) görüntülenmek üzere.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>2. Verilerin Kullanım Amaçları ve İşleme</h2>
+                <p>Verileriniz şu amaçlarla sınırlı olarak işlenir:</p>
+                <ul>
+                    <li>Kullanıcı hesaplarının oluşturulması ve güvenli giriş süreçlerinin yönetilmesi.</li>
+                    <li>Futbol bilgi yarışması, düello ve puan tablolarının işleyişi.</li>
+                    <li>Uygulama performansının takibi ve kullanıcı deneyiminin iyileştirilmesi.</li>
+                    <li>Gerekli durumlarda önemli güncellemeler hakkında bilgilendirme yapılması.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>3. Veri Güvenliği ve Saklama</h2>
+                <p>Toplanan veriler, yüksek güvenlik standartlarına sahip bulut tabanlı altyapılar (Google Firebase) üzerinde şifrelenmiş olarak saklanır. Verileriniz, yasaların öngördüğü durumlar haricinde üçüncü şahıslara satılmaz veya paylaşılmaz.</p>
+            </section>
+
+            <section>
+                <h2>4. Üçüncü Taraf Entegrasyonları</h2>
+                <p>Uygulama, teknik altyapı ve analiz için aşağıdaki güvenilir servisleri kullanmaktadır:</p>
+                <ul>
+                    <li><strong>Google Play & Apple App Store:</strong> Dağıtım ve ödeme işlemleri için.</li>
+                    <li><strong>Firebase (Google):</strong> Veri tabanı, kimlik doğrulama ve hata raporlama (Crashlytics) için.</li>
+                    <li><strong>AdMob:</strong> Uygulama içinde reklam gösterimi sağlamak amacıyla cihaz reklam kimliğini (IDFA/AAID) kullanabilir.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>5. Veri Silme ve Kullanıcı Hakları (Hesap Silme)</h2>
+                <p>Google ve Apple politikalarıyla uyumlu olarak, kullanıcılarımıza verileri üzerinde tam kontrol sağlıyoruz:</p>
+                <p><strong>Hesap ve Veri Silme:</strong> Kullanıcılar, uygulama ayarları içerisindeki "Hesabımı Sil" butonunu kullanarak veya <a href="mailto:apptopcu@gmail.com">apptopcu@gmail.com</a> adresine taleplerini ileterek tüm kişisel verilerinin kalıcı olarak silinmesini isteyebilirler. Hesap silme işlemi gerçekleştiğinde, kullanıcıya ait tüm profil bilgileri ve fotoğraflar sunucularımızdan geri döndürülemez şekilde temizlenir.</p>
+            </section>
+
+            <section>
+                <h2>6. Çocukların Gizliliği</h2>
+                <p>Uygulamamız genel izleyici kitlesine hitap etmekle birlikte, 13 yaşın altındaki çocuklardan bilerek kişisel veri toplamayı amaçlamaz. Bir hata sonucu veri toplandığı tespit edilirse, söz konusu bilgiler derhal silinir.</p>
+            </section>
+
+            <section id="contact">
+                <h2>7. İletişim</h2>
+                <div class="contact-card">
+                    <p>Gizlilik politikamız hakkındaki sorularınız veya geri bildirimleriniz için bizimle iletişime geçebilirsiniz:</p>
+                    <p><strong>E-posta:</strong> <a href="mailto:apptopcu@gmail.com">apptopcu@gmail.com</a></p>
+                    <p><strong>Geliştirici:</strong> Omer Kocbay</p>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 TOPCU | <strong>Omer Kocbay</strong> tarafından hazırlanmıştır.</p>
+        </footer>
+    </div>
+
+</body>
+</html>
